@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280" alt="btc-race-4h-02 logo"/>
+
+**Anchor core + tail churn bot for make.fun's BTC scalp race 4h bounty, $100 in USDC.**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6-0A1931?style=for-the-badge&labelColor=FF7A00&logo=typescript&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-0A1931?style=for-the-badge&labelColor=FF7A00)
+![By Kontenlaris Studio](https://img.shields.io/badge/by-Kontenlaris_Studio-0A1931?style=for-the-badge&labelColor=FF7A00)
+
+</div>
+
 # BTC Scalp Race 4h — Anchor Core + Tail Churn
 
 [![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
